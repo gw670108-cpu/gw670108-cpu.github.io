@@ -3,3 +3,4 @@ Allow: /
 Disallow: /giant-apps/assets/downloads/
 
 Sitemap: https://gw670108-cpu.github.io/giant-apps/sitemap.xml
+Sitemap: https://gw670108-cpu.github.io/sitemap.xml
